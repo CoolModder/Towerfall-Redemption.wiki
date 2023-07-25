@@ -6,6 +6,6 @@ List of custom arrow types and their functions from Oops, All Arrows Mod.
 | Slime Arrow  | ![SlimeArrow](https://github.com/CoolModder/Towerfall-Redemption/assets/132532001/47de5165-3b87-4a33-a866-43038b8f08b8) | Covers surfaces in slime that reduces movement. Explodes on contact with fire.|
 | Bait Arrow  | ![BaitArrow](https://github.com/CoolModder/Towerfall-Redemption/assets/132532001/c3a5ac5d-b9ce-4689-bf72-cd35ad271ae6) | Summons monsters! Be careful!|
 | Prism Trap Arrow  |![PrismTrapArrow](https://github.com/CoolModder/Towerfall-Redemption/assets/132532001/1ecf0984-ecf3-4571-8662-96d12961013f) | Creates a trap that traps unfortunate archers who touch it in a prism.|
-| Land Mine Arrow  |![LandMineArrow](https://github.com/CoolModder/Towerfall-Redemption/assets/132532001/9fee2509-09db-44a0-8651-203cb0a93038)| Touch it to go Kaboom!|
+| Land Mine Arrow  |![LandMineArrow](https://github.com/CoolModder/Towerfall-Redemption/assets/132532001/9fee2509-09db-44a0-8651-203cb0a93038)| Touch the land mines it creates to explode|
 
 
