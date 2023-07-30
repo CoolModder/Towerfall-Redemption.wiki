@@ -8,5 +8,8 @@ List of custom arrow types and their functions from Oops, All Arrows Mod.
 | Prism Trap Arrow  |![PrismTrapArrow](https://github.com/CoolModder/Towerfall-Redemption/assets/132532001/1ecf0984-ecf3-4571-8662-96d12961013f) | Creates a trap that traps unfortunate archers who touch it in a prism.|
 | Land Mine Arrow  |![LandMineArrow](https://github.com/CoolModder/Towerfall-Redemption/assets/132532001/9fee2509-09db-44a0-8651-203cb0a93038)| Touch the land mines it creates to explode! Very dangerous in the dark.|
 | Rocket Arrow |![RocketArrow](https://github.com/CoolModder/Towerfall-Redemption/assets/132532001/006aeed2-2f54-4533-b3e1-9f86235c8740)| Homes in on a target and explodes!|
+| Freaky Arrow | ![FreakyArrow](https://github.com/CoolModder/Towerfall-Redemption/assets/132532001/157d3a3b-3d32-4b28-abe7-b3a5f097d901)| Upon being caught, swaps the place of the player who caught it with the owner. |
+
+
 
 
