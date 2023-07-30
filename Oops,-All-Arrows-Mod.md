@@ -9,6 +9,12 @@ List of custom arrow types and their functions from Oops, All Arrows Mod.
 | Land Mine Arrow  |![LandMineArrow](https://github.com/CoolModder/Towerfall-Redemption/assets/132532001/9fee2509-09db-44a0-8651-203cb0a93038)| Touch the land mines it creates to explode! Very dangerous in the dark.|
 | Rocket Arrow |![RocketArrow](https://github.com/CoolModder/Towerfall-Redemption/assets/132532001/006aeed2-2f54-4533-b3e1-9f86235c8740)| Homes in on a target and explodes!|
 | Freaky Arrow | ![FreakyArrow](https://github.com/CoolModder/Towerfall-Redemption/assets/132532001/157d3a3b-3d32-4b28-abe7-b3a5f097d901)| Upon being caught, swaps the place of the player who caught it with the owner. |
+| Tornado Arrow | ![TornadoArrow](https://github.com/CoolModder/Towerfall-Redemption/assets/132532001/be68719a-779e-48b7-8b6e-4fe429c237a7)| Summons Tornados|
+| Mech Arrow |![MechArrow](https://github.com/CoolModder/Towerfall-Redemption/assets/132532001/118e8e1c-dd74-4760-832a-3d49132be5b8) | Splits into three mini arrows mid flight. Mini arrows can not be used, but can still be caught.|
+| Boomerang Arrows|![BoomerangArrow](https://github.com/CoolModder/Towerfall-Redemption/assets/132532001/151dcb12-7f88-4181-920f-5ce6ba96750e)| How can they even shoot this with bows?|
+
+#Variants
+
 
 
 
