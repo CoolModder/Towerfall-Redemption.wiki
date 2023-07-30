@@ -15,7 +15,12 @@ List of custom arrow types and their functions from Oops, All Arrows Mod.
 
 # Variants
 
-
-
+| Name | Image | Description |
+| ------------- | ------------- | ------------ | 
+| Variety Pack || Gives players a random set of different arrows |
+| Infinite Warping || Freaky Arrows are not destroyed on catch |
+| Double Spread || Mech Arrows split into six instead of three |
+| Chaotic Baits || Bait arrows summon stronger enemies |
+| Sonic Boom || Boomerangs EXPLODE |
 
 
