@@ -13,7 +13,7 @@ List of custom arrow types and their functions from Oops, All Arrows Mod.
 | Mech Arrow |![MechArrow](https://github.com/CoolModder/Towerfall-Redemption/assets/132532001/118e8e1c-dd74-4760-832a-3d49132be5b8) | Splits into three mini arrows mid flight. Mini arrows can not be used, but can still be caught.|
 | Boomerang Arrows|![BoomerangArrow](https://github.com/CoolModder/Towerfall-Redemption/assets/132532001/151dcb12-7f88-4181-920f-5ce6ba96750e)| How can they even shoot this with bows?|
 
-#Variants
+# Variants
 
 
 
