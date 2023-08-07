@@ -10,7 +10,7 @@ List of custom arrow types and their functions from Oops, All Arrows Mod.
 | Rocket Arrow |![RocketArrow](https://github.com/CoolModder/Towerfall-Redemption/assets/132532001/006aeed2-2f54-4533-b3e1-9f86235c8740)| Homes in on a target and explodes!| King's Court |
 | Freaky Arrow | ![FreakyArrow](https://github.com/CoolModder/Towerfall-Redemption/assets/132532001/157d3a3b-3d32-4b28-abe7-b3a5f097d901)| Upon being caught, swaps the place of the player who caught it with the owner. | Cataclysm |
 | Tornado Arrow | ![TornadoArrow](https://github.com/CoolModder/Towerfall-Redemption/assets/132532001/be68719a-779e-48b7-8b6e-4fe429c237a7)| Summons Tornados on impact that target the nearest player.| Flight |
-| Mech Arrow |![MechArrow](https://github.com/CoolModder/Towerfall-Redemption/assets/132532001/118e8e1c-dd74-4760-832a-3d49132be5b8) | Splits into three mini arrows mid flight. Mini arrows can not be used, but can still be caught.| Backfire |
+| Mech Arrow |![MechArrow](https://github.com/CoolModder/Towerfall-Redemption/assets/132532001/118e8e1c-dd74-4760-832a-3d49132be5b8) | Splits into three mini arrows mid flight. Mini arrows can not be used, but can still be caught. Can be manually exploded.| Backfire |
 | Boomerang Arrows|![BoomerangArrow](https://github.com/CoolModder/Towerfall-Redemption/assets/132532001/151dcb12-7f88-4181-920f-5ce6ba96750e)| How can they even shoot this with bows?| Dreadwood |
 
 # Variants
