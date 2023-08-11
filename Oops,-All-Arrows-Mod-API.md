@@ -17,10 +17,10 @@ public static class OopsArrowsModImports
 ```
 Then add this in Load():
 ```
-    public override void Load()
-    {
-        typeof(OopsArrowsModImports).ModInterop();
-    }
+public override void Load()
+{
+    typeof(OopsArrowsModImports).ModInterop();
+}
 ```  
 ## Using API
 TODO
