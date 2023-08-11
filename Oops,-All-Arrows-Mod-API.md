@@ -2,7 +2,7 @@
 Looking for content? Go Here: https://github.com/CoolModder/Towerfall-Redemption/wiki/Oops,-All-Arrows-Mod 
 ***
 ## Accessing API
-In your FortRise Module, add this to reference the API:
+In your FortRise Module, add this to the bottom to reference the API:
 ```       
 [ModImportName("com.fortrise.OopsArrowsMod")] 
 public static class OopsArrowsModImports
@@ -15,5 +15,9 @@ public static class OopsArrowsModImports
     public static Action<Pickups, string, string> AddCustomPickupSpawn;
 }
 ```
-
-    
+Then add this in Load()
+```
+typeof(OopsArrowsModImports).ModInterop();
+```  
+## Using API
+TODO
