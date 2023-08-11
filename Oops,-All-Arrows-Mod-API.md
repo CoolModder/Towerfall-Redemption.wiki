@@ -15,9 +15,12 @@ public static class OopsArrowsModImports
     public static Action<Pickups, string, string> AddCustomPickupSpawn;
 }
 ```
-Then add this in Load()
+Then add this in Load():
 ```
-typeof(OopsArrowsModImports).ModInterop();
+    public override void Load()
+    {
+        typeof(OopsArrowsModImports).ModInterop();
+    }
 ```  
 ## Using API
 TODO
