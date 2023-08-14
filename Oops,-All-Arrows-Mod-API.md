@@ -31,7 +31,7 @@ OopsArrowsModImports.AutoLinkArrowStartVariants(MatchVariants variants, Variant 
 Description:
 Links all start with arrow type(s) variants to the provided VariantToBeLinked.
 
-## AddCustomArrow
+### AddCustomArrow
 Usage:
 ```
 OopsArrowsModImports.AddCustomArrow(ArrowTypes Arrow, string StartVariant, string ExcludeVariant, string TowerTheme)
@@ -39,7 +39,7 @@ OopsArrowsModImports.AddCustomArrow(ArrowTypes Arrow, string StartVariant, strin
 Description:
 Adds the arrow type Arrow to the custom arrow list. Can be started with and excluded (pass the name of the variant) and will spawn in the name of the tower (TowerTheme) when spawn in towers is turned on.
 
-## AddCustomArrowSpawn
+### AddCustomArrowSpawn
 Usage:
 ```
 OopsArrowsModImports.AddCustomArrowSpawn(ArrowTypes Arrow, string StartVariant, string ExcludeVariant, string TowerTheme, string SpawnWith)
