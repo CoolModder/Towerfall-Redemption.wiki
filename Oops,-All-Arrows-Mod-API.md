@@ -23,4 +23,26 @@ public override void Load()
 }
 ```  
 ## Using API
-TODO
+### AutoLinkArrowStartVariants
+Usage:
+```
+OopsArrowsModImports.AutoLinkArrowStartVariants(MatchVariants variants, Variant VariantToBeLinked);
+```
+Description:
+Links all start with arrow type(s) variants to the provided VariantToBeLinked.
+
+## AddCustomArrow
+Usage:
+```
+OopsArrowsModImports.AddCustomArrow(ArrowTypes Arrow, string StartVariant, string ExcludeVariant, string TowerTheme)
+```
+Description:
+Adds the arrow type Arrow to the custom arrow list. Can be started with and excluded (pass the name of the variant) and will spawn in the name of the tower (TowerTheme) when spawn in towers is turned on.
+
+## AddCustomArrowSpawn
+Usage:
+```
+OopsArrowsModImports.AddCustomArrowSpawn(ArrowTypes Arrow, string StartVariant, string ExcludeVariant, string TowerTheme, string SpawnWith)
+```
+Description:
+Adds the arrow type Arrow to the custom arrow list. Can be started with and excluded (pass the name of the variant) and will spawn in the name of the tower (TowerTheme) when variant SpawnWith (pass the name of the Variant) is on.
