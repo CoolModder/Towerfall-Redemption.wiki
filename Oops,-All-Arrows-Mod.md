@@ -1,4 +1,7 @@
-# Custom Arrow Types
+# Oops All Arrows Mod
+Looking for API? Go Here: https://github.com/CoolModder/Towerfall-Redemption/wiki/Oops,-All-Arrows-Mod-API
+***
+## Custom Arrow Types
 List of custom arrow types and their functions from Oops, All Arrows Mod.
 | Name | Image | Description | Tower |
 | ------------- | ------------- | ------------ | ----------|
@@ -13,7 +16,7 @@ List of custom arrow types and their functions from Oops, All Arrows Mod.
 | Mech Arrow |![MechArrow](https://github.com/CoolModder/Towerfall-Redemption/assets/132532001/118e8e1c-dd74-4760-832a-3d49132be5b8) | Splits into three mini arrows mid flight. Mini arrows can not be used, but can still be caught. Can be manually exploded.| Backfire |
 | Boomerang Arrows|![BoomerangArrow](https://github.com/CoolModder/Towerfall-Redemption/assets/132532001/151dcb12-7f88-4181-920f-5ce6ba96750e)| How can they even shoot this with bows?| Dreadwood |
 
-# Variants
+## Variants
 
 | Name | Image | Description |
 | ------------- | ------------- | ------------ | 
