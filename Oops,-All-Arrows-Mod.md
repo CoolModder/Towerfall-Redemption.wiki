@@ -1,5 +1,4 @@
 # Oops All Arrows Mod Content
-***
 ## Custom Arrow Types
 List of custom arrow types and their functions from Oops, All Arrows Mod.
 | Name | Image | Description | Tower |
@@ -14,7 +13,7 @@ List of custom arrow types and their functions from Oops, All Arrows Mod.
 | Tornado Arrow | ![TornadoArrow](https://github.com/CoolModder/Towerfall-Redemption/assets/132532001/be68719a-779e-48b7-8b6e-4fe429c237a7)| Summons Tornados on impact that target the nearest player.| Flight |
 | Mech Arrow |![MechArrow](https://github.com/CoolModder/Towerfall-Redemption/assets/132532001/118e8e1c-dd74-4760-832a-3d49132be5b8) | Splits into three mini arrows mid flight. Mini arrows can not be used, but can still be caught. Can be manually exploded.| Backfire |
 | Boomerang Arrows|![BoomerangArrow](https://github.com/CoolModder/Towerfall-Redemption/assets/132532001/151dcb12-7f88-4181-920f-5ce6ba96750e)| How can they even shoot this with bows?| Dreadwood |
-
+| Nyan Arrows|![NyanArrow](https://github.com/CoolModder/Towerfall-Redemption/assets/132532001/24da28c9-8129-469b-8158-df28ac22e505)| Bouncy rainbows of destruction. | Twilight Spire |
 ## Variants
 
 | Name | Image | Description |
