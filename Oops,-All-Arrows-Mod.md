@@ -1,5 +1,4 @@
 # Oops All Arrows Mod Content
-Looking for API? [Go Here](https://github.com/CoolModder/Towerfall-Redemption/wiki/Oops,-All-Arrows-Mod-API)
 ***
 ## Custom Arrow Types
 List of custom arrow types and their functions from Oops, All Arrows Mod.
